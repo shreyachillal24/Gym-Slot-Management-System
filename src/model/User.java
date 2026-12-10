@@ -10,7 +10,7 @@ public class User {
 	    private int userId;
 	    private String name;
 	    private String email;
-	    private String passwordHash;
+	    private String password;
 	    private String role;
 	    private Timestamp createdAt;
 
@@ -18,11 +18,11 @@ public class User {
 	    }
 
 	    public User(String name, String email,
-	                String passwordHash, String role) {
+	                String password, String role) {
 
 	        this.name = name;
 	        this.email = email;
-	        this.passwordHash = passwordHash;
+	        this.password = password;
 	        this.role = role;
 	    }
 
@@ -50,12 +50,12 @@ public class User {
 	        this.email = email;
 	    }
 
-	    public String getPasswordHash() {
-	        return passwordHash;
+	    public String getPassword() {
+	        return password;
 	    }
 
-	    public void setPasswordHash(String passwordHash) {
-	        this.passwordHash = passwordHash;
+	    public void setPassword(String password) {
+	        this.password = password;
 	    }
 
 	    public String getRole() {
